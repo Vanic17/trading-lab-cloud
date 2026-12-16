@@ -2,7 +2,7 @@
   "portfolio": "conservative_v2",
   "experiment": "EXP-002-P2 · Prudente 2.0",
   "version": "2.0.0",
-  "generatedAt": "2026-12-16T07:58:32Z",
+  "generatedAt": "2026-12-16T18:51:34Z",
   "coverage": {
     "configured": 30,
     "eligible": 28,
@@ -17,68 +17,73 @@
       }
     ]
   },
-  "cash": 214.01,
-  "positionsValue": 149.27,
-  "equity": 363.28,
-  "pnl": -136.72,
+  "cash": 283.09,
+  "positionsValue": 76.99,
+  "equity": 360.08,
+  "pnl": -139.92,
   "openPositions": {
     "LTC": {
       "units": 2.0400058451487113,
       "entryPrice": 35.64,
       "openedAt": "2026-12-12T09:23:59Z"
-    },
-    "AVAX": {
-      "units": 13.395023281248495,
-      "entryPrice": 5.425,
-      "openedAt": "2026-12-12T09:23:59Z"
     }
   },
-  "actions": [],
+  "actions": [
+    {
+      "at": "2026-12-16T18:51:34Z",
+      "side": "SELL",
+      "symbol": "AVAX",
+      "price": 5.171,
+      "units": 13.395023281248495,
+      "fee": 0.18,
+      "reason": "trend reversal"
+    }
+  ],
   "decisions": [
     {
       "symbol": "BTC",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "ETH",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "SOL",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "XRP",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "ADA",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "DOGE",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "DOT",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "AVAX",
-      "decision": "HOLD",
-      "reason": "position remains within exit rules"
+      "decision": "SELL",
+      "reason": "trend reversal"
     },
     {
       "symbol": "LINK",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "LTC",
@@ -88,52 +93,52 @@
     {
       "symbol": "XLM",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "ATOM",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "ALGO",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "UNI",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "AAVE",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "FIL",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "NEAR",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "ICP",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "ETC",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "BCH",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "MKR",
@@ -143,12 +148,12 @@
     {
       "symbol": "SAND",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "MANA",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "EOS",
@@ -158,202 +163,202 @@
     {
       "symbol": "XTZ",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "FLOW",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "KSM",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "KAVA",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "SNX",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     },
     {
       "symbol": "COMP",
       "decision": "SKIP",
-      "reason": "market filter: BTC trend not positive or unavailable"
+      "reason": "cooldown: no entries in an exit cycle"
     }
   ],
   "market": {
     "SOL": {
       "pair": "SOLEUR",
-      "price": 51.95,
+      "price": 50.19,
       "bullish": false,
-      "rsi": 38.69
-    },
-    "BTC": {
-      "pair": "XBTEUR",
-      "price": 41707.0,
-      "bullish": false,
-      "rsi": 30.69
-    },
-    "ETH": {
-      "pair": "ETHEUR",
-      "price": 1304.32,
-      "bullish": false,
-      "rsi": 35.81
-    },
-    "XRP": {
-      "pair": "XRPEUR",
-      "price": 0.69262,
-      "bullish": false,
-      "rsi": 27.27
-    },
-    "AVAX": {
-      "pair": "AVAXEUR",
-      "price": 5.195,
-      "bullish": true,
-      "rsi": 36.44
-    },
-    "DOT": {
-      "pair": "DOTEUR",
-      "price": 0.5086,
-      "bullish": true,
-      "rsi": 47.36
-    },
-    "UNI": {
-      "pair": "UNIEUR",
-      "price": 3.5951,
-      "bullish": true,
-      "rsi": 42.85
-    },
-    "LINK": {
-      "pair": "LINKEUR",
-      "price": 6.5491,
-      "bullish": false,
-      "rsi": 42.71
-    },
-    "FIL": {
-      "pair": "FILEUR",
-      "price": 0.361,
-      "bullish": false,
-      "rsi": 42.43
-    },
-    "ATOM": {
-      "pair": "ATOMEUR",
-      "price": 0.8655,
-      "bullish": false,
-      "rsi": 30.85
-    },
-    "AAVE": {
-      "pair": "AAVEEUR",
-      "price": 80.97,
-      "bullish": false,
-      "rsi": 38.47
-    },
-    "DOGE": {
-      "pair": "XDGEUR",
-      "price": 0.0416963,
-      "bullish": false,
-      "rsi": 27.51
-    },
-    "ALGO": {
-      "pair": "ALGOEUR",
-      "price": 0.09211,
-      "bullish": false,
-      "rsi": 60.61
-    },
-    "XLM": {
-      "pair": "XLMEUR",
-      "price": 0.108721,
-      "bullish": false,
-      "rsi": 16.78
-    },
-    "LTC": {
-      "pair": "LTCEUR",
-      "price": 39.06,
-      "bullish": true,
-      "rsi": 59.5
-    },
-    "NEAR": {
-      "pair": "NEAREUR",
-      "price": 2.1849,
-      "bullish": false,
-      "rsi": 32.45
-    },
-    "ICP": {
-      "pair": "ICPEUR",
-      "price": 1.337,
-      "bullish": false,
-      "rsi": 34.78
-    },
-    "ETC": {
-      "pair": "ETCEUR",
-      "price": 4.302,
-      "bullish": true,
-      "rsi": 22.59
-    },
-    "COMP": {
-      "pair": "COMPEUR",
-      "price": 9.97,
-      "bullish": false,
-      "rsi": 16.85
-    },
-    "KSM": {
-      "pair": "KSMEUR",
-      "price": 1.887,
-      "bullish": false,
-      "rsi": 47.43
-    },
-    "MANA": {
-      "pair": "MANAEUR",
-      "price": 0.04471,
-      "bullish": false,
-      "rsi": 42.77
-    },
-    "SNX": {
-      "pair": "SNXEUR",
-      "price": 0.1042,
-      "bullish": false,
-      "rsi": 47.2
-    },
-    "SAND": {
-      "pair": "SANDEUR",
-      "price": 0.02541,
-      "bullish": false,
-      "rsi": 44.64
-    },
-    "BCH": {
-      "pair": "BCHEUR",
-      "price": 168.59,
-      "bullish": false,
-      "rsi": 33.92
-    },
-    "XTZ": {
-      "pair": "XTZEUR",
-      "price": 0.1634,
-      "bullish": false,
-      "rsi": 30.49
-    },
-    "FLOW": {
-      "pair": "FLOWEUR",
-      "price": 0.01056,
-      "bullish": false,
-      "rsi": 34.08
-    },
-    "KAVA": {
-      "pair": "KAVAEUR",
-      "price": 0.0214,
-      "bullish": true,
-      "rsi": 57.14
+      "rsi": 30.0
     },
     "ADA": {
       "pair": "ADAEUR",
-      "price": 0.113265,
+      "price": 0.109968,
       "bullish": false,
-      "rsi": 43.57
+      "rsi": 32.08
+    },
+    "ETH": {
+      "pair": "ETHEUR",
+      "price": 1229.7,
+      "bullish": false,
+      "rsi": 23.58
+    },
+    "DOGE": {
+      "pair": "XDGEUR",
+      "price": 0.0400102,
+      "bullish": false,
+      "rsi": 20.22
+    },
+    "DOT": {
+      "pair": "DOTEUR",
+      "price": 0.4904,
+      "bullish": true,
+      "rsi": 30.91
+    },
+    "XLM": {
+      "pair": "XLMEUR",
+      "price": 0.105636,
+      "bullish": false,
+      "rsi": 10.86
+    },
+    "LTC": {
+      "pair": "LTCEUR",
+      "price": 37.74,
+      "bullish": true,
+      "rsi": 57.8
+    },
+    "LINK": {
+      "pair": "LINKEUR",
+      "price": 6.34049,
+      "bullish": false,
+      "rsi": 33.03
+    },
+    "AVAX": {
+      "pair": "AVAXEUR",
+      "price": 5.171,
+      "bullish": false,
+      "rsi": 38.13
+    },
+    "FIL": {
+      "pair": "FILEUR",
+      "price": 0.3582,
+      "bullish": false,
+      "rsi": 38.92
+    },
+    "XRP": {
+      "pair": "XRPEUR",
+      "price": 0.67414,
+      "bullish": false,
+      "rsi": 23.95
+    },
+    "ATOM": {
+      "pair": "ATOMEUR",
+      "price": 0.8365,
+      "bullish": false,
+      "rsi": 21.32
+    },
+    "UNI": {
+      "pair": "UNIEUR",
+      "price": 3.496,
+      "bullish": true,
+      "rsi": 31.71
+    },
+    "ALGO": {
+      "pair": "ALGOEUR",
+      "price": 0.0859,
+      "bullish": false,
+      "rsi": 45.22
+    },
+    "AAVE": {
+      "pair": "AAVEEUR",
+      "price": 78.66,
+      "bullish": false,
+      "rsi": 27.1
+    },
+    "BTC": {
+      "pair": "XBTEUR",
+      "price": 40070.5,
+      "bullish": false,
+      "rsi": 26.44
+    },
+    "ICP": {
+      "pair": "ICPEUR",
+      "price": 1.239,
+      "bullish": false,
+      "rsi": 22.26
+    },
+    "ETC": {
+      "pair": "ETCEUR",
+      "price": 4.152,
+      "bullish": true,
+      "rsi": 25.08
+    },
+    "BCH": {
+      "pair": "BCHEUR",
+      "price": 165.71,
+      "bullish": false,
+      "rsi": 29.04
+    },
+    "NEAR": {
+      "pair": "NEAREUR",
+      "price": 2.0127,
+      "bullish": false,
+      "rsi": 22.23
+    },
+    "KSM": {
+      "pair": "KSMEUR",
+      "price": 1.803,
+      "bullish": false,
+      "rsi": 34.78
+    },
+    "XTZ": {
+      "pair": "XTZEUR",
+      "price": 0.15681,
+      "bullish": false,
+      "rsi": 16.94
+    },
+    "COMP": {
+      "pair": "COMPEUR",
+      "price": 9.88,
+      "bullish": false,
+      "rsi": 18.6
+    },
+    "SNX": {
+      "pair": "SNXEUR",
+      "price": 0.0999,
+      "bullish": false,
+      "rsi": 30.94
+    },
+    "FLOW": {
+      "pair": "FLOWEUR",
+      "price": 0.01004,
+      "bullish": false,
+      "rsi": 12.37
+    },
+    "MANA": {
+      "pair": "MANAEUR",
+      "price": 0.04357,
+      "bullish": false,
+      "rsi": 30.45
+    },
+    "KAVA": {
+      "pair": "KAVAEUR",
+      "price": 0.0205,
+      "bullish": true,
+      "rsi": 31.03
+    },
+    "SAND": {
+      "pair": "SANDEUR",
+      "price": 0.02461,
+      "bullish": false,
+      "rsi": 29.44
     }
   }
 }
