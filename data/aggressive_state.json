@@ -1,16 +1,10 @@
 {
   "active": true,
   "startedAt": "2026-09-13T15:35:20Z",
-  "lastRun": "2026-12-22T04:22:52Z",
-  "cash": 121.30462666801967,
+  "lastRun": "2026-12-22T12:00:06Z",
+  "cash": 241.82058561358303,
   "initialCash": 500,
-  "positions": {
-    "LTC": {
-      "units": 3.073775559664575,
-      "entryPrice": 39.06,
-      "openedAt": "2026-12-16T07:58:32Z"
-    }
-  },
+  "positions": {},
   "trades": [
     {
       "at": "2026-09-13T15:35:20Z",
@@ -1748,13 +1742,22 @@
       "units": 134.42048517520215,
       "fee": 0.29,
       "reason": "trend reversal"
+    },
+    {
+      "at": "2026-12-22T12:00:06Z",
+      "side": "SELL",
+      "symbol": "LTC",
+      "price": 39.31,
+      "units": 3.073775559664575,
+      "fee": 0.31,
+      "reason": "trend reversal"
     }
   ],
   "lastReport": {
     "portfolio": "aggressive",
     "experiment": "EXP-002-A · Crypto 30 Aggressive",
     "version": "1.0.0",
-    "generatedAt": "2026-12-22T04:22:52Z",
+    "generatedAt": "2026-12-22T12:00:06Z",
     "coverage": {
       "configured": 30,
       "eligible": 28,
@@ -1769,18 +1772,22 @@
         }
       ]
     },
-    "cash": 121.3,
-    "positionsValue": 120.18,
-    "equity": 241.49,
-    "pnl": -258.51,
-    "openPositions": {
-      "LTC": {
+    "cash": 241.82,
+    "positionsValue": 0,
+    "equity": 241.82,
+    "pnl": -258.18,
+    "openPositions": {},
+    "actions": [
+      {
+        "at": "2026-12-22T12:00:06Z",
+        "side": "SELL",
+        "symbol": "LTC",
+        "price": 39.31,
         "units": 3.073775559664575,
-        "entryPrice": 39.06,
-        "openedAt": "2026-12-16T07:58:32Z"
+        "fee": 0.31,
+        "reason": "trend reversal"
       }
-    },
-    "actions": [],
+    ],
     "decisions": [
       {
         "symbol": "BTC",
@@ -1790,12 +1797,12 @@
       {
         "symbol": "ETH",
         "decision": "SKIP",
-        "reason": "RSI below entry range"
+        "reason": "trend not positive"
       },
       {
         "symbol": "SOL",
         "decision": "SKIP",
-        "reason": "RSI below entry range"
+        "reason": "trend not positive"
       },
       {
         "symbol": "XRP",
@@ -1810,7 +1817,7 @@
       {
         "symbol": "DOGE",
         "decision": "SKIP",
-        "reason": "RSI below entry range"
+        "reason": "trend not positive"
       },
       {
         "symbol": "DOT",
@@ -1825,12 +1832,12 @@
       {
         "symbol": "LINK",
         "decision": "SKIP",
-        "reason": "RSI below entry range"
+        "reason": "trend not positive"
       },
       {
         "symbol": "LTC",
-        "decision": "HOLD",
-        "reason": "position remains within exit rules"
+        "decision": "SELL",
+        "reason": "trend reversal"
       },
       {
         "symbol": "XLM",
@@ -1875,7 +1882,7 @@
       {
         "symbol": "ETC",
         "decision": "SKIP",
-        "reason": "RSI below entry range"
+        "reason": "trend not positive"
       },
       {
         "symbol": "BCH",
@@ -1905,7 +1912,7 @@
       {
         "symbol": "XTZ",
         "decision": "SKIP",
-        "reason": "RSI below entry range"
+        "reason": "trend not positive"
       },
       {
         "symbol": "FLOW",
@@ -1934,173 +1941,173 @@
       }
     ],
     "market": {
-      "BTC": {
-        "pair": "XBTEUR",
-        "price": 42839.8,
+      "ETH": {
+        "pair": "ETHEUR",
+        "price": 1370.41,
         "bullish": false,
-        "rsi": 39.28
-      },
-      "LINK": {
-        "pair": "LINKEUR",
-        "price": 7.22076,
-        "bullish": true,
-        "rsi": 41.55
-      },
-      "XRP": {
-        "pair": "XRPEUR",
-        "price": 0.70706,
-        "bullish": false,
-        "rsi": 29.39
-      },
-      "DOGE": {
-        "pair": "XDGEUR",
-        "price": 0.0449845,
-        "bullish": true,
-        "rsi": 37.39
-      },
-      "ADA": {
-        "pair": "ADAEUR",
-        "price": 0.118151,
-        "bullish": false,
-        "rsi": 27.83
+        "rsi": 33.79
       },
       "FIL": {
         "pair": "FILEUR",
-        "price": 0.4171,
+        "price": 0.4034,
         "bullish": false,
-        "rsi": 37.58
+        "rsi": 35.91
       },
-      "ETH": {
-        "pair": "ETHEUR",
-        "price": 1408.91,
-        "bullish": true,
-        "rsi": 41.46
-      },
-      "UNI": {
-        "pair": "UNIEUR",
-        "price": 4.0733,
-        "bullish": true,
-        "rsi": 42.07
-      },
-      "SOL": {
-        "pair": "SOLEUR",
-        "price": 54.35,
-        "bullish": true,
-        "rsi": 36.8
-      },
-      "AVAX": {
-        "pair": "AVAXEUR",
-        "price": 5.388,
+      "BTC": {
+        "pair": "XBTEUR",
+        "price": 42277.9,
         "bullish": false,
-        "rsi": 24.13
-      },
-      "DOT": {
-        "pair": "DOTEUR",
-        "price": 0.5145,
-        "bullish": false,
-        "rsi": 20.15
-      },
-      "ATOM": {
-        "pair": "ATOMEUR",
-        "price": 0.8472,
-        "bullish": false,
-        "rsi": 16.15
-      },
-      "ALGO": {
-        "pair": "ALGOEUR",
-        "price": 0.09132,
-        "bullish": false,
-        "rsi": 40.56
+        "rsi": 38.36
       },
       "XLM": {
         "pair": "XLMEUR",
-        "price": 0.104849,
+        "price": 0.104156,
         "bullish": false,
-        "rsi": 27.18
+        "rsi": 25.78
       },
       "AAVE": {
         "pair": "AAVEEUR",
-        "price": 87.11,
+        "price": 85.42,
         "bullish": false,
-        "rsi": 39.86
+        "rsi": 33.82
       },
-      "NEAR": {
-        "pair": "NEAREUR",
-        "price": 2.0155,
+      "XRP": {
+        "pair": "XRPEUR",
+        "price": 0.69475,
         "bullish": false,
-        "rsi": 19.02
+        "rsi": 26.91
+      },
+      "LINK": {
+        "pair": "LINKEUR",
+        "price": 7.10692,
+        "bullish": false,
+        "rsi": 39.12
+      },
+      "ALGO": {
+        "pair": "ALGOEUR",
+        "price": 0.09536,
+        "bullish": false,
+        "rsi": 46.47
+      },
+      "SOL": {
+        "pair": "SOLEUR",
+        "price": 53.56,
+        "bullish": false,
+        "rsi": 33.44
+      },
+      "UNI": {
+        "pair": "UNIEUR",
+        "price": 3.9704,
+        "bullish": true,
+        "rsi": 36.27
+      },
+      "DOT": {
+        "pair": "DOTEUR",
+        "price": 0.4963,
+        "bullish": false,
+        "rsi": 12.8
+      },
+      "ADA": {
+        "pair": "ADAEUR",
+        "price": 0.116374,
+        "bullish": false,
+        "rsi": 29.36
+      },
+      "ATOM": {
+        "pair": "ATOMEUR",
+        "price": 0.8413,
+        "bullish": false,
+        "rsi": 23.33
+      },
+      "DOGE": {
+        "pair": "XDGEUR",
+        "price": 0.0445279,
+        "bullish": false,
+        "rsi": 37.89
       },
       "LTC": {
         "pair": "LTCEUR",
-        "price": 39.1,
-        "bullish": true,
-        "rsi": 33.75
-      },
-      "BCH": {
-        "pair": "BCHEUR",
-        "price": 172.06,
+        "price": 39.31,
         "bullish": false,
-        "rsi": 52.19
+        "rsi": 44.34
+      },
+      "NEAR": {
+        "pair": "NEAREUR",
+        "price": 1.983,
+        "bullish": false,
+        "rsi": 15.38
       },
       "ICP": {
         "pair": "ICPEUR",
-        "price": 1.349,
+        "price": 1.337,
         "bullish": false,
-        "rsi": 23.28
-      },
-      "MANA": {
-        "pair": "MANAEUR",
-        "price": 0.0435,
-        "bullish": false,
-        "rsi": 15.94
-      },
-      "KSM": {
-        "pair": "KSMEUR",
-        "price": 1.862,
-        "bullish": false,
-        "rsi": 17.37
-      },
-      "XTZ": {
-        "pair": "XTZEUR",
-        "price": 0.17238,
-        "bullish": true,
-        "rsi": 43.0
-      },
-      "FLOW": {
-        "pair": "FLOWEUR",
-        "price": 0.01023,
-        "bullish": false,
-        "rsi": 22.73
+        "rsi": 19.43
       },
       "ETC": {
         "pair": "ETCEUR",
-        "price": 4.512,
-        "bullish": true,
-        "rsi": 39.04
+        "price": 4.618,
+        "bullish": false,
+        "rsi": 47.94
       },
       "SAND": {
         "pair": "SANDEUR",
-        "price": 0.026,
+        "price": 0.02548,
         "bullish": false,
-        "rsi": 27.89
+        "rsi": 21.83
+      },
+      "BCH": {
+        "pair": "BCHEUR",
+        "price": 166.24,
+        "bullish": false,
+        "rsi": 44.75
+      },
+      "MANA": {
+        "pair": "MANAEUR",
+        "price": 0.043,
+        "bullish": false,
+        "rsi": 13.0
+      },
+      "XTZ": {
+        "pair": "XTZEUR",
+        "price": 0.16922,
+        "bullish": false,
+        "rsi": 40.34
       },
       "COMP": {
         "pair": "COMPEUR",
-        "price": 8.81,
+        "price": 8.73,
         "bullish": false,
-        "rsi": 22.79
+        "rsi": 20.0
       },
-      "KAVA": {
-        "pair": "KAVAEUR",
-        "price": 0.0243,
-        "bullish": true,
-        "rsi": 26.67
+      "KSM": {
+        "pair": "KSMEUR",
+        "price": 1.859,
+        "bullish": false,
+        "rsi": 28.19
+      },
+      "FLOW": {
+        "pair": "FLOWEUR",
+        "price": 0.01038,
+        "bullish": false,
+        "rsi": 42.11
       },
       "SNX": {
         "pair": "SNXEUR",
-        "price": 0.1061,
+        "price": 0.1063,
         "bullish": false,
-        "rsi": 41.26
+        "rsi": 48.23
+      },
+      "KAVA": {
+        "pair": "KAVAEUR",
+        "price": 0.0246,
+        "bullish": true,
+        "rsi": 35.48
+      },
+      "AVAX": {
+        "pair": "AVAXEUR",
+        "price": 5.305,
+        "bullish": false,
+        "rsi": 23.72
       }
     }
   },
@@ -4533,6 +4540,13 @@
       "cash": 121.3,
       "positionsValue": 120.18,
       "btcPrice": 42839.8
+    },
+    {
+      "at": "2026-12-22T12:00:06Z",
+      "equity": 241.82,
+      "cash": 241.82,
+      "positionsValue": 0,
+      "btcPrice": 42277.9
     }
   ],
   "benchmarks": {
